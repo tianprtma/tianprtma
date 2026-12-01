@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="Footer — Give me a Coffee">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#161b2e"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="898" height="98" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes waveShift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+    }
+    .wave-anim { animation: waveShift 7s ease-in-out infinite; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="900" height="100" fill="url(#waveGrad2)"/>
+    <path class="wave-anim" d="M-40,56 C120,16 280,88 460,48 C640,8 780,78 960,42 L960,110 L-40,110 Z" fill="url(#waveGrad1)"/>
+    <path d="M0,74 C200,46 420,96 680,62 C780,48 850,62 900,54 L900,110 L0,110 Z" fill="#7aa2f7" fill-opacity="0.14"/>
+    <text x="450" y="54" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#c0caf5">
+      ☕ Give me a Coffee  ·  Always Building, Automating &amp; Breaking Things Safely  ·  @tianprtma
+    </text>
+  </g>
+  <rect x="1" y="1" width="898" height="98" rx="14" fill="none" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1"/>
+</svg>

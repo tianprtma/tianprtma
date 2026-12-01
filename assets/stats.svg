@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 195" width="460" height="195" role="img" aria-label="GitHub Stats for tianprtma">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#151b2c"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="50%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 15px; font-weight: 700; fill: #7aa2f7; }
+    .sub { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; fill: #565f89; }
+    .label { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 12px; font-weight: 500; fill: #a9b1d6; }
+    .value { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 700; }
+    .rank { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 22px; font-weight: 800; fill: #c0caf5; }
+    .rankSub { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9px; fill: #7dcfff; letter-spacing: 0.8px; }
+  </style>
+
+  <rect x="1" y="1" width="458" height="193" rx="14" fill="url(#cardBg)" stroke="#292e42" stroke-width="1.2"/>
+  <text x="22" y="30" class="title">GitHub Overview</text>
+  <text x="438" y="30" text-anchor="end" class="sub">@tianprtma · 2026-12-01</text>
+  <line x1="22" y1="40" x2="438" y2="40" stroke="#292e42" stroke-width="1"/>
+
+    <g transform="translate(22, 58)">
+      <g transform="translate(0, -11) scale(0.62)" fill="none" stroke="#7dcfff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2L14.5 9L22 9.5L16.2 14.2L18 21.5L12 17.6L6 21.5L7.8 14.2L2 9.5L9.5 9Z"/>
+      </g>
+      <text x="22" y="1" class="label">Yearly Contributions</text>
+      <text x="292" y="1" text-anchor="end" class="value" fill="#7dcfff">29</text>
+    </g>
+    <g transform="translate(22, 83)">
+      <g transform="translate(0, -11) scale(0.62)" fill="none" stroke="#7aa2f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10zM2 12h5M17 12h5"/>
+      </g>
+      <text x="22" y="1" class="label">Commits (Last Year)</text>
+      <text x="292" y="1" text-anchor="end" class="value" fill="#7aa2f7">24</text>
+    </g>
+    <g transform="translate(22, 108)">
+      <g transform="translate(0, -11) scale(0.62)" fill="none" stroke="#bb9af7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5zM8 8h8M8 12h8M8 16h5"/>
+      </g>
+      <text x="22" y="1" class="label">Public Repositories</text>
+      <text x="292" y="1" text-anchor="end" class="value" fill="#bb9af7">23 (6 original)</text>
+    </g>
+    <g transform="translate(22, 133)">
+      <g transform="translate(0, -11) scale(0.62)" fill="none" stroke="#9ece6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 4a2 2 0 1 0 0 4a2 2 0 1 0 0-4zM6 16a2 2 0 1 0 0 4a2 2 0 1 0 0-4zM18 16a2 2 0 1 0 0 4a2 2 0 1 0 0-4zM6 8v8M18 16V9a3 3 0 0 0-3-3h-3"/>
+      </g>
+      <text x="22" y="1" class="label">Pull Requests</text>
+      <text x="292" y="1" text-anchor="end" class="value" fill="#9ece6a">2</text>
+    </g>
+    <g transform="translate(22, 158)">
+      <g transform="translate(0, -11) scale(0.62)" fill="none" stroke="#e0af68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l2.6 5.3l5.9.8l-4.2 4.1l1 5.8L12 16.2L6.7 19l1-5.8l-4.2-4.1l5.9-.8z"/>
+      </g>
+      <text x="22" y="1" class="label">Stars &amp; Forks</text>
+      <text x="292" y="1" text-anchor="end" class="value" fill="#e0af68">0 ★ · 4 forks</text>
+    </g>
+
+  <g transform="translate(384, 112)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1f2438" stroke-width="7"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="url(#ringGrad)" stroke-width="7"
+            stroke-linecap="round"
+            stroke-dasharray="226.19"
+            stroke-dashoffset="81.43"
+            transform="rotate(-90)"/>
+    <text x="0" y="6" text-anchor="middle" class="rank">B+</text>
+    <text x="0" y="21" text-anchor="middle" class="rankSub">ACTIVE</text>
+  </g>
+</svg>
