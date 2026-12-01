@@ -26,7 +26,7 @@
 
   <rect x="1" y="1" width="878" height="173" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="31.0" y="27" class="hdr">Contribution Grid Snake</text>
-  <text x="849.0" y="27" text-anchor="end" class="sub">29 contributions in the last year · @tianprtma</text>
+  <text x="849.0" y="27" text-anchor="end" class="sub">30 contributions in the last year · @tianprtma</text>
 
   <g>
     <rect x="31.0" y="44.0" width="12" height="12" rx="2.6" fill="#ebedf0"/>
@@ -395,7 +395,7 @@
     <rect x="821.5" y="137.0" width="12" height="12" rx="2.6" fill="#ebedf0"/>
     <rect x="837.0" y="44.0" width="12" height="12" rx="2.6" fill="#ebedf0"/>
     <rect x="837.0" y="59.5" width="12" height="12" rx="2.6" fill="#ebedf0"/>
-    <rect x="837.0" y="75.0" width="12" height="12" rx="2.6" fill="#9be9a8"/>
+    <rect x="837.0" y="75.0" width="12" height="12" rx="2.6" fill="#40c463"/>
   </g>
 
   <g>

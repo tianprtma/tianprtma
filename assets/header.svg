@@ -1,75 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Tian Pratama — Web3, Full-Stack, AI Automation &amp; Security Researcher">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b0f19"/>
-      <stop offset="50%" stop-color="#13192b"/>
-      <stop offset="100%" stop-color="#0d1117"/>
-    </linearGradient>
-
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.7"/>
-    </linearGradient>
-
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#7dcfff"/>
-      <stop offset="80%" stop-color="#7aa2f7"/>
-      <stop offset="100%" stop-color="#bb9af7"/>
-    </linearGradient>
-
-    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
-    </radialGradient>
-
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#7aa2f7" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#292e42" stroke-opacity="0.45" stroke-width="1"/>
     </pattern>
 
     <clipPath id="cardClip">
-      <rect x="2" y="2" width="896" height="226" rx="18"/>
+      <rect x="2" y="2" width="896" height="226" rx="16"/>
     </clipPath>
   </defs>
 
   <style>
     @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); opacity: 0.7; }
-      50% { transform: translateY(-6px); opacity: 1; }
-    }
-    @keyframes pulseGlow {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 1; }
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
     }
     @keyframes scanMove {
-      0% { transform: translateX(-320px); opacity: 0; }
-      20% { opacity: 0.9; }
-      80% { opacity: 0.9; }
-      100% { transform: translateX(920px); opacity: 0; }
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(920px); }
     }
     @keyframes blink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
-    .orb-a { animation: pulseGlow 6s ease-in-out infinite; }
-    .orb-b { animation: pulseGlow 7.5s ease-in-out 1.5s infinite; }
     .node-1 { animation: floatSlow 4.2s ease-in-out infinite; }
     .node-2 { animation: floatSlow 5.1s ease-in-out 0.8s infinite; }
     .node-3 { animation: floatSlow 4.6s ease-in-out 1.6s infinite; }
@@ -80,17 +32,12 @@
   </style>
 
   <g clip-path="url(#cardClip)">
-    <!-- Base canvas + grid -->
-    <rect x="0" y="0" width="900" height="230" fill="url(#bgGrad)"/>
+    <!-- Flat dark canvas + crisp grid -->
+    <rect x="0" y="0" width="900" height="230" fill="#0d1117"/>
     <rect x="0" y="0" width="900" height="230" fill="url(#grid)"/>
 
-    <!-- Ambient Tokyo Night Orbs -->
-    <circle cx="150" cy="40" r="190" fill="url(#orbBlue)" class="orb-a"/>
-    <circle cx="770" cy="190" r="210" fill="url(#orbPurple)" class="orb-b"/>
-    <circle cx="460" cy="240" r="160" fill="url(#orbCyan)" class="orb-a"/>
-
-    <!-- Decorative Right-side Cyber Constellations -->
-    <g stroke="#7aa2f7" stroke-opacity="0.22" stroke-width="1">
+    <!-- Geometric Right-side Constellation (flat colors) -->
+    <g stroke="#30363d" stroke-width="1.2">
       <line x1="720" y1="48" x2="788" y2="82"/>
       <line x1="788" y1="82" x2="848" y2="54"/>
       <line x1="788" y1="82" x2="758" y2="146"/>
@@ -103,41 +50,41 @@
     </g>
     <g class="node-2">
       <circle cx="788" cy="82" r="4.5" fill="#7aa2f7"/>
-      <circle cx="788" cy="82" r="10" fill="none" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="788" cy="82" r="10" fill="none" stroke="#30363d" stroke-width="1.2"/>
     </g>
     <g class="node-3">
-      <circle cx="758" cy="146" r="3" fill="#9ece6a"/>
+      <circle cx="758" cy="146" r="3.5" fill="#9ece6a"/>
       <circle cx="834" cy="162" r="3.5" fill="#e0af68"/>
     </g>
 
-    <!-- Decorative Left-side Vertical Accent Bar -->
-    <rect x="42" y="42" width="4" height="146" rx="2" fill="url(#borderGrad)"/>
+    <!-- Solid Left Accent Bar -->
+    <rect x="42" y="42" width="4" height="146" rx="2" fill="#7aa2f7"/>
 
-    <!-- Terminal Pill -->
-    <rect x="64" y="40" width="286" height="28" rx="14" fill="#1a1f36" stroke="#7aa2f7" stroke-opacity="0.4" stroke-width="1"/>
+    <!-- Flat Terminal Pill -->
+    <rect x="64" y="40" width="286" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
     <circle cx="80" cy="54" r="4" fill="#9ece6a"/>
-    <text x="93" y="58" class="mono" font-size="11.5" fill="#a9b1d6">~/tianprtma · Give me a Coffee ☕</text>
+    <text x="93" y="58" class="mono" font-size="11.5" fill="#c9d1d9">~/tianprtma · Give me a Coffee ☕</text>
 
-    <!-- Main Heading -->
-    <text x="64" y="114" class="sans" font-size="44" font-weight="800" letter-spacing="-0.8" fill="url(#nameGrad)">Tian Pratama</text>
-    <text x="358" y="114" class="mono" font-size="17" font-weight="600" fill="#565f89">@tianprtma</text>
+    <!-- Solid Crisp Heading -->
+    <text x="64" y="114" class="sans" font-size="44" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">Tian Pratama</text>
+    <text x="358" y="114" class="mono" font-size="17" font-weight="600" fill="#7aa2f7">@tianprtma</text>
 
-    <!-- Subtitle / Role Pills -->
-    <text x="64" y="148" class="sans" font-size="15.5" font-weight="500" fill="#c0caf5">
-      Web3 &amp; DeFi Builder  <tspan fill="#565f89">·</tspan>  Full-Stack Dev  <tspan fill="#565f89">·</tspan>  Python &amp; AI Agents  <tspan fill="#565f89">·</tspan>  Security Researcher
+    <!-- Subtitle -->
+    <text x="64" y="148" class="sans" font-size="15.5" font-weight="500" fill="#c9d1d9">
+      Web3 &amp; DeFi Builder  <tspan fill="#484f58">·</tspan>  Full-Stack Dev  <tspan fill="#484f58">·</tspan>  Python &amp; AI Agents  <tspan fill="#484f58">·</tspan>  Security Researcher
     </text>
 
     <!-- Mini Terminal Prompt Line -->
     <text x="64" y="182" class="mono" font-size="12.5" fill="#7dcfff">$</text>
     <text x="78" y="182" class="mono" font-size="12.5" fill="#9ece6a">whoami</text>
-    <text x="132" y="182" class="mono" font-size="12.5" fill="#565f89">--stack</text>
-    <text x="190" y="182" class="mono" font-size="12.5" fill="#a9b1d6">ts · py · nextjs · evm · playwright · security</text>
+    <text x="132" y="182" class="mono" font-size="12.5" fill="#8b949e">--stack</text>
+    <text x="190" y="182" class="mono" font-size="12.5" fill="#c9d1d9">ts · py · nextjs · evm · playwright · security</text>
     <rect x="528" y="170" width="7.5" height="14" rx="1.5" fill="#7aa2f7" class="cursor"/>
 
-    <!-- Animated Bottom Accent Scanline -->
-    <rect x="0" y="224" width="320" height="3" fill="url(#scanLine)" class="scan"/>
+    <!-- Flat Animated Bottom Accent Bar -->
+    <rect x="0" y="225" width="200" height="3" fill="#7aa2f7" class="scan"/>
   </g>
 
-  <!-- Crisp Outer Border -->
-  <rect x="2" y="2" width="896" height="226" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <!-- Crisp Flat Border -->
+  <rect x="2" y="2" width="896" height="226" rx="16" fill="none" stroke="#30363d" stroke-width="1.2"/>
 </svg>

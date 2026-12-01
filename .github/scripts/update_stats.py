@@ -175,36 +175,25 @@ def render_stats_svg(user: dict) -> str:
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 195" width="460" height="195" role="img" aria-label="GitHub Stats for {escape(USERNAME)}">
-  <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#151b2c"/>
-    </linearGradient>
-    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7dcfff"/>
-      <stop offset="50%" stop-color="#7aa2f7"/>
-      <stop offset="100%" stop-color="#bb9af7"/>
-    </linearGradient>
-  </defs>
   <style>
     .title {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 15px; font-weight: 700; fill: #7aa2f7; }}
-    .sub {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; fill: #565f89; }}
-    .label {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 12px; font-weight: 500; fill: #a9b1d6; }}
+    .sub {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; fill: #8b949e; }}
+    .label {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 12px; font-weight: 500; fill: #c9d1d9; }}
     .value {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 700; }}
-    .rank {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 22px; font-weight: 800; fill: #c0caf5; }}
+    .rank {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 22px; font-weight: 800; fill: #f0f6fc; }}
     .rankSub {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 9px; fill: #7dcfff; letter-spacing: 0.8px; }}
   </style>
 
-  <rect x="1" y="1" width="458" height="193" rx="14" fill="url(#cardBg)" stroke="#292e42" stroke-width="1.2"/>
+  <rect x="1" y="1" width="458" height="193" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
   <text x="22" y="30" class="title">GitHub Overview</text>
   <text x="438" y="30" text-anchor="end" class="sub">@{escape(USERNAME)} · {updated}</text>
-  <line x1="22" y1="40" x2="438" y2="40" stroke="#292e42" stroke-width="1"/>
+  <line x1="22" y1="40" x2="438" y2="40" stroke="#21262d" stroke-width="1"/>
 
 {chr(10).join(rows_svg)}
 
   <g transform="translate(384, 112)">
-    <circle cx="0" cy="0" r="{radius}" fill="none" stroke="#1f2438" stroke-width="7"/>
-    <circle cx="0" cy="0" r="{radius}" fill="none" stroke="url(#ringGrad)" stroke-width="7"
+    <circle cx="0" cy="0" r="{radius}" fill="none" stroke="#21262d" stroke-width="7"/>
+    <circle cx="0" cy="0" r="{radius}" fill="none" stroke="#7aa2f7" stroke-width="7"
             stroke-linecap="round"
             stroke-dasharray="{circumference:.2f}"
             stroke-dashoffset="{dash_offset:.2f}"
@@ -267,27 +256,23 @@ def render_langs_svg(user: dict) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 195" width="460" height="195" role="img" aria-label="Top Languages for {escape(USERNAME)}">
   <defs>
-    <linearGradient id="langBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#151b2c"/>
-    </linearGradient>
     <clipPath id="barClip">
       <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6"/>
     </clipPath>
   </defs>
   <style>
     .title {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 15px; font-weight: 700; fill: #bb9af7; }}
-    .sub {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; fill: #565f89; }}
-    .langName {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 12px; font-weight: 600; fill: #c0caf5; }}
+    .sub {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; fill: #8b949e; }}
+    .langName {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-size: 12px; font-weight: 600; fill: #c9d1d9; }}
     .langPct {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; fill: #7dcfff; }}
   </style>
 
-  <rect x="1" y="1" width="458" height="193" rx="14" fill="url(#langBg)" stroke="#292e42" stroke-width="1.2"/>
+  <rect x="1" y="1" width="458" height="193" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
   <text x="22" y="30" class="title">Most Used Languages</text>
   <text x="438" y="30" text-anchor="end" class="sub">original public repos</text>
-  <line x1="22" y1="40" x2="438" y2="40" stroke="#292e42" stroke-width="1"/>
+  <line x1="22" y1="40" x2="438" y2="40" stroke="#21262d" stroke-width="1"/>
 
-  <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6" fill="#1f2438"/>
+  <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6" fill="#21262d"/>
   <g clip-path="url(#barClip)">
 {chr(10).join(segments)}
   </g>
@@ -304,9 +289,9 @@ def render_snake_svg(user: dict, dark: bool = True) -> str:
 
     if dark:
         bg_fill = "#0d1117"
-        border_stroke = "#292e42"
+        border_stroke = "#30363d"
         text_color = "#7aa2f7"
-        sub_color = "#565f89"
+        sub_color = "#8b949e"
         palette = {
             "NONE": "#161b22",
             "FIRST_QUARTILE": "#0e4429",
